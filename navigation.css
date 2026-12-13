@@ -1,7 +1,7 @@
 /* Shared navigation on every page. */
 .nav {
     display: flex;
-    gap: 20px;
+    gap: 22px;
     margin: 1em 0;
     flex-wrap: wrap;
 }
