@@ -53,6 +53,7 @@ ENV/
 *~
 
 # Local files
+/local/
 .local
 .cache/
 
